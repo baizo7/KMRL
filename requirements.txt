@@ -18,3 +18,4 @@ email-validator
 transformers
 torch
 sentencepiece
+flask
